@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f5f7;
+}
+
+
+.header {
+    background-color: #1b556c;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+}
+
+.header h1 {
+    font-size: 26px;
+}
+
+
+.banner {
+    width: 100%;
+}
+
+.banner img {
+    width: 100%;
+    height: 700px;       
+    object-fit: cover;   
+    display: block;
+}
+
+
+.container {
+    width: 800px;        
+    margin: 40px auto;   
+}
+
+
+.row-three {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+
+.square-box {
+    width: 250px;
+    height: 250px;
+}
+
+.square-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;   
+}
+
+
+.missing-box {
+    background-color: #ef4f66;
+    color: black;
+    text-align: center;
+    font-size: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.more-puppies {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 40px;
+    color: #333333;
+}
+
+
+.row-two {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.rectangle-box {
+    width: 385px;       
+    height: 480px;
+}
+
+.rectangle-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.footer {
+    background-color: #1b556c;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+.footer p {
+    font-size: 20px;
+    font-weight: bold;
+}
